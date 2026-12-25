@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="367.2pt" viewBox="0 0 792 367.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-24T19:52:16.486397</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 367.2 
+L 792 367.2 
+L 792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 44.5104 135.834624 
+L 428.7096 135.834624 
+L 428.7096 88.128 
+L 44.5104 88.128 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="82.93032" y="115.358773" transform="rotate(-0 82.93032 115.358773)">Processing step</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 428.7096 135.834624 
+L 568.4184 135.834624 
+L 568.4184 88.128 
+L 428.7096 88.128 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="554.44752" y="115.358773" transform="rotate(-0 554.44752 115.358773)">Removed</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 568.4184 135.834624 
+L 743.0544 135.834624 
+L 743.0544 88.128 
+L 568.4184 88.128 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="725.5908" y="115.358773" transform="rotate(-0 725.5908 115.358773)">Remaining</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 44.5104 183.541248 
+L 428.7096 183.541248 
+L 428.7096 135.834624 
+L 44.5104 135.834624 
+z
+" style="fill: #e6eff6; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102c48" x="82.93032" y="163.065397" transform="rotate(-0 82.93032 163.065397)">Read CSV</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 428.7096 183.541248 
+L 568.4184 183.541248 
+L 568.4184 135.834624 
+L 428.7096 135.834624 
+z
+" style="fill: #e6eff6; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #102c48" x="554.44752" y="163.064889" transform="rotate(-0 554.44752 163.064889)">—</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 568.4184 183.541248 
+L 743.0544 183.541248 
+L 743.0544 135.834624 
+L 568.4184 135.834624 
+z
+" style="fill: #e6eff6; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #102c48" x="725.5908" y="163.064889" transform="rotate(-0 725.5908 163.064889)">193,852</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 44.5104 231.247872 
+L 428.7096 231.247872 
+L 428.7096 183.541248 
+L 44.5104 183.541248 
+z
+" style="fill: #f6fafc; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102c48" x="82.93032" y="210.772021" transform="rotate(-0 82.93032 210.772021)">Exclude empty text</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 428.7096 231.247872 
+L 568.4184 231.247872 
+L 568.4184 183.541248 
+L 428.7096 183.541248 
+z
+" style="fill: #f6fafc; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #102c48" x="554.44752" y="210.771513" transform="rotate(-0 554.44752 210.771513)">2</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 568.4184 231.247872 
+L 743.0544 231.247872 
+L 743.0544 183.541248 
+L 568.4184 183.541248 
+z
+" style="fill: #f6fafc; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #102c48" x="725.5908" y="210.771513" transform="rotate(-0 725.5908 210.771513)">193,850</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 44.5104 278.954496 
+L 428.7096 278.954496 
+L 428.7096 231.247872 
+L 44.5104 231.247872 
+z
+" style="fill: #e6eff6; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102c48" x="82.93032" y="258.478645" transform="rotate(-0 82.93032 258.478645)">Collapse repeated text</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 428.7096 278.954496 
+L 568.4184 278.954496 
+L 568.4184 231.247872 
+L 428.7096 231.247872 
+z
+" style="fill: #e6eff6; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #102c48" x="554.44752" y="258.478137" transform="rotate(-0 554.44752 258.478137)">1,733</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 568.4184 278.954496 
+L 743.0544 278.954496 
+L 743.0544 231.247872 
+L 568.4184 231.247872 
+z
+" style="fill: #e6eff6; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #102c48" x="725.5908" y="258.478137" transform="rotate(-0 725.5908 258.478137)">192,117</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 44.5104 326.66112 
+L 428.7096 326.66112 
+L 428.7096 278.954496 
+L 44.5104 278.954496 
+z
+" style="fill: #f6fafc; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007d76" x="82.93032" y="306.185269" transform="rotate(-0 82.93032 306.185269)">Exclude conflicting labels</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 428.7096 326.66112 
+L 568.4184 326.66112 
+L 568.4184 278.954496 
+L 428.7096 278.954496 
+z
+" style="fill: #f6fafc; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #007d76" x="554.44752" y="306.184761" transform="rotate(-0 554.44752 306.184761)">5</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 568.4184 326.66112 
+L 743.0544 326.66112 
+L 743.0544 278.954496 
+L 568.4184 278.954496 
+z
+" style="fill: #f6fafc; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #007d76" x="725.5908" y="306.184761" transform="rotate(-0 725.5908 306.184761)">192,112</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102c48" x="35.64" y="33.048" transform="rotate(-0 35.64 33.048)">Cleaning the email corpus</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #435e78" x="35.64" y="64.26" transform="rotate(-0 35.64 64.26)">Each row starts from the preceding total. Conflicts count distinct texts after grouping.</text>
+  </g>
+ </g>
+</svg>

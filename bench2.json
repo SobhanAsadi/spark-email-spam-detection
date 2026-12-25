@@ -1,0 +1,53 @@
+{
+  "threads": 2,
+  "master": "local[2]",
+  "partitions": 17,
+  "dataset_sha256": "bca9507e1dd300e25f1da163fd271ed7f6f85395597a73e06d98928ac4a56885",
+  "bytes": 189440417,
+  "emails": 192112,
+  "features": 32768,
+  "driver_memory": "3g",
+  "aqe": false,
+  "java": "17.0.15+6",
+  "spark": "3.5.5",
+  "pyspark": "3.5.5",
+  "warmup": {
+    "seconds": 18.68825310000102,
+    "tokens": 49234400,
+    "emails": 192112,
+    "jobs": [
+      1
+    ],
+    "success": true
+  },
+  "runs": [
+    {
+      "seconds": 16.102694800007157,
+      "tokens": 49234400,
+      "emails": 192112,
+      "jobs": [
+        2
+      ],
+      "success": true
+    },
+    {
+      "seconds": 15.758947599999374,
+      "tokens": 49234400,
+      "emails": 192112,
+      "jobs": [
+        3
+      ],
+      "success": true
+    },
+    {
+      "seconds": 15.587116599985166,
+      "tokens": 49234400,
+      "emails": 192112,
+      "jobs": [
+        4
+      ],
+      "success": true
+    }
+  ],
+  "median_seconds": 15.758947599999374
+}

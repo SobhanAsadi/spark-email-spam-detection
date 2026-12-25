@@ -1,0 +1,6 @@
+ObjectHashAggregate(keys=[], functions=[aggregate_metrics(Sum, ComputeMean, ComputeWeightSum, tf#338, 1.0, 0, 0), count(1)], output=[vector_sum#347, emails#349L])
++- Exchange SinglePartition, ENSURE_REQUIREMENTS, [plan_id=136]
+   +- ObjectHashAggregate(keys=[], functions=[partial_aggregate_metrics(Sum, ComputeMean, ComputeWeightSum, tf#338, 1.0, 0, 0), partial_count(1)], output=[buf#354, count#355L])
+      +- *(1) Project [UDF(UDF(body#1)) AS tf#338]
+         +- *(1) ColumnarToRow
+            +- FileScan parquet [body#1] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[data/clean], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<body:string>

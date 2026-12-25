@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="367.2pt" viewBox="0 0 792 367.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-24T19:52:16.989447</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 367.2 
+L 792 367.2 
+L 792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1"/>
+  <g id="axes_2">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 87.12 199.512 
+L 176.88 199.512 
+L 176.88 135.864 
+L 87.12 135.864 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="132" y="171.065461" transform="rotate(-0 132 171.065461)">Actual</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 176.88 199.512 
+L 266.64 199.512 
+L 266.64 135.864 
+L 176.88 135.864 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="221.76" y="171.064953" transform="rotate(-0 221.76 171.064953)">Ham</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 266.64 199.512 
+L 356.4 199.512 
+L 356.4 135.864 
+L 266.64 135.864 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="311.52" y="171.064953" transform="rotate(-0 311.52 171.064953)">Spam</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 87.12 263.16 
+L 176.88 263.16 
+L 176.88 199.512 
+L 87.12 199.512 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="132" y="234.712953" transform="rotate(-0 132 234.712953)">Ham</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 176.88 263.16 
+L 266.64 263.16 
+L 266.64 199.512 
+L 176.88 199.512 
+z
+" style="fill: #007d76; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="221.76" y="234.712953" transform="rotate(-0 221.76 234.712953)">19,733</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 266.64 263.16 
+L 356.4 263.16 
+L 356.4 199.512 
+L 266.64 199.512 
+z
+" style="fill: #e6eff6; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="311.52" y="234.712953" transform="rotate(-0 311.52 234.712953)">616</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 87.12 326.808 
+L 176.88 326.808 
+L 176.88 263.16 
+L 87.12 263.16 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="132" y="298.360953" transform="rotate(-0 132 298.360953)">Spam</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 176.88 326.808 
+L 266.64 326.808 
+L 266.64 263.16 
+L 176.88 263.16 
+z
+" style="fill: #e6eff6; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="221.76" y="298.360953" transform="rotate(-0 221.76 298.360953)">1,378</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 266.64 326.808 
+L 356.4 326.808 
+L 356.4 263.16 
+L 266.64 263.16 
+z
+" style="fill: #007d76; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="311.52" y="298.360953" transform="rotate(-0 311.52 298.360953)">16,691</text>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="221.76" y="121.864" transform="rotate(-0 221.76 121.864)">Counts + Naive Bayes</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="table_2">
+    <g id="patch_11">
+     <path d="M 475.2 199.512 
+L 564.96 199.512 
+L 564.96 135.864 
+L 475.2 135.864 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="520.08" y="171.065461" transform="rotate(-0 520.08 171.065461)">Actual</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 564.96 199.512 
+L 654.72 199.512 
+L 654.72 135.864 
+L 564.96 135.864 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="609.84" y="171.064953" transform="rotate(-0 609.84 171.064953)">Ham</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 654.72 199.512 
+L 744.48 199.512 
+L 744.48 135.864 
+L 654.72 135.864 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="699.6" y="171.064953" transform="rotate(-0 699.6 171.064953)">Spam</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 475.2 263.16 
+L 564.96 263.16 
+L 564.96 199.512 
+L 475.2 199.512 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="520.08" y="234.712953" transform="rotate(-0 520.08 234.712953)">Ham</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 564.96 263.16 
+L 654.72 263.16 
+L 654.72 199.512 
+L 564.96 199.512 
+z
+" style="fill: #007d76; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="609.84" y="234.712953" transform="rotate(-0 609.84 234.712953)">19,861</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 654.72 263.16 
+L 744.48 263.16 
+L 744.48 199.512 
+L 654.72 199.512 
+z
+" style="fill: #e6eff6; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="699.6" y="234.712953" transform="rotate(-0 699.6 234.712953)">488</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 475.2 326.808 
+L 564.96 326.808 
+L 564.96 263.16 
+L 475.2 263.16 
+z
+" style="fill: #102c48; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="520.08" y="298.360953" transform="rotate(-0 520.08 298.360953)">Spam</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 564.96 326.808 
+L 654.72 326.808 
+L 654.72 263.16 
+L 564.96 263.16 
+z
+" style="fill: #e6eff6; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="609.84" y="298.360953" transform="rotate(-0 609.84 298.360953)">879</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 654.72 326.808 
+L 744.48 326.808 
+L 744.48 263.16 
+L 654.72 263.16 
+z
+" style="fill: #007d76; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="699.6" y="298.360953" transform="rotate(-0 699.6 298.360953)">17,190</text>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="609.84" y="121.864" transform="rotate(-0 609.84 121.864)">TF-IDF + logistic regression</text>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102c48" x="35.64" y="33.048" transform="rotate(-0 35.64 33.048)">Confusion matrices for the same test set</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #435e78" x="35.64" y="64.26" transform="rotate(-0 35.64 64.26)">Rows show actual classes. Columns show predicted classes. Each cell counts emails.</text>
+  </g>
+ </g>
+</svg>

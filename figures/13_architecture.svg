@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="432pt" viewBox="0 0 792 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-24T19:52:16.733446</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 792 432 
+L 792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 176.088 126.522 
+Q 200.9898 126.522 224.102746 126.522 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 218.902746 123.922 
+L 224.102746 126.522 
+L 218.902746 129.122 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 370.128 126.522 
+Q 395.0298 126.522 418.142746 126.522 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 412.942746 123.922 
+L 418.142746 126.522 
+L 412.942746 129.122 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 564.168 126.522 
+Q 589.0698 126.522 612.182746 126.522 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 606.982746 123.922 
+L 612.182746 126.522 
+L 606.982746 129.122 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 687.06 145.476 
+Q 687.06 176.013 687.06 204.761146 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 689.66 199.561146 
+L 687.06 204.761146 
+L 684.46 199.561146 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 622.38 225.504 
+Q 573.2232 225.504 525.855254 225.504 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 531.055254 228.104 
+L 525.855254 225.504 
+L 531.055254 222.904 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 402.468 225.504 
+Q 352.341 225.504 304.002854 225.504 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 309.202854 228.104 
+L 304.002854 225.504 
+L 309.202854 222.904 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 434.808 244.458 
+Q 363.66 273.942 294.164575 302.741167 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 299.963792 303.152358 
+L 294.164575 302.741167 
+L 297.973058 298.348508 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 493.02 244.458 
+Q 531.828 272.889 569.192959 300.262819 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 566.534754 295.09233 
+L 569.192959 300.262819 
+L 563.461646 299.28709 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 590.04 339.228 
+Q 590.04 359.235 590.04 377.453146 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 592.64 372.253146 
+L 590.04 377.453146 
+L 587.44 372.253146 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 266.64 339.228 
+Q 266.64 359.235 266.64 377.453146 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 269.24 372.253146 
+L 266.64 377.453146 
+L 264.04 372.253146 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 499.488 396.09 
+Q 412.17 396.09 326.640854 396.09 
+" style="fill: none; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 331.840854 398.69 
+L 326.640854 396.09 
+L 331.840854 393.49 
+z
+" style="fill: #6786a4; stroke: #6786a4; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_13">
+     <path d="M 61.997813 136.482469 
+L 147.882188 136.482469 
+L 147.882188 116.561531 
+L 61.997813 116.561531 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="104.94" y="129.639656" transform="rotate(-0 104.94 129.639656)">Kaggle CSV</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_14">
+     <path d="M 236.325938 136.482469 
+L 361.634063 136.482469 
+L 361.634063 116.561531 
+L 236.325938 116.561531 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="298.98" y="129.639656" transform="rotate(-0 298.98 129.639656)">Spark DataFrame</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_15">
+     <path d="M 442.397813 136.482469 
+L 543.642188 136.482469 
+L 543.642188 116.561531 
+L 442.397813 116.561531 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="493.02" y="129.639656" transform="rotate(-0 493.02 129.639656)">Data cleaning</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_16">
+     <path d="M 628.330312 136.482 
+L 745.789688 136.482 
+L 745.789688 116.562 
+L 628.330312 116.562 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="687.06" y="129.639187" transform="rotate(-0 687.06 129.639187)">Parquet storage</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_17">
+     <path d="M 640.595625 235.464469 
+L 733.524375 235.464469 
+L 733.524375 215.543531 
+L 640.595625 215.543531 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2261aa" x="687.06" y="228.621656" transform="rotate(-0 687.06 228.621656)">Tokenization</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_18">
+     <path d="M 420.992813 235.464469 
+L 500.367188 235.464469 
+L 500.367188 215.543531 
+L 420.992813 215.543531 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2261aa" x="460.68" y="228.621656" transform="rotate(-0 460.68 228.621656)">HashingTF</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_19">
+     <path d="M 122.040938 243.867281 
+L 281.879062 243.867281 
+L 281.879062 207.140719 
+L 122.040938 207.140719 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #007d76" transform="translate(126.000938 221.420016)">Parallel benchmarking</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #007d76" transform="translate(128.004375 235.823297)">Vector sum and count</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_20">
+     <path d="M 221.49375 332.340469 
+L 311.78625 332.340469 
+L 311.78625 312.419531 
+L 221.49375 312.419531 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2261aa" x="266.64" y="325.497656" transform="rotate(-0 266.64 325.497656)">Naive Bayes</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_21">
+     <path d="M 564.270938 332.34 
+L 615.809063 332.34 
+L 615.809063 312.42 
+L 564.270938 312.42 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007d76" x="590.04" y="325.497187" transform="rotate(-0 590.04 325.497187)">TF-IDF</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_22">
+     <path d="M 521.698125 406.050469 
+L 658.381875 406.050469 
+L 658.381875 386.129531 
+L 521.698125 386.129531 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007d76" x="590.04" y="399.207656" transform="rotate(-0 590.04 399.207656)">Logistic regression</text>
+   </g>
+   <g id="text_11">
+    <g id="patch_23">
+     <path d="M 226.925625 406.050469 
+L 306.354375 406.050469 
+L 306.354375 386.129531 
+L 226.925625 386.129531 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #102c48" x="266.64" y="399.207656" transform="rotate(-0 266.64 399.207656)">Evaluation</text>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102c48" x="35.64" y="38.88" transform="rotate(-0 35.64 38.88)">Spark data flow and benchmark scope</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #435e78" x="35.64" y="75.6" transform="rotate(-0 35.64 75.6)">The timing includes the Parquet scan, tokenization, hashing and vector sum.</text>
+  </g>
+ </g>
+</svg>

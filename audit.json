@@ -1,0 +1,14 @@
+{
+  "raw": {
+    "Spam": 91692,
+    "Ham": 102160,
+    "blank": 2
+  },
+  "multiline": 28906,
+  "unique_nonempty": 192117,
+  "retained": {
+    "Spam": 90387,
+    "Ham": 101725,
+    "conflict": 5
+  }
+}

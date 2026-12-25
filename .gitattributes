@@ -1,0 +1,6 @@
+# Preserve exact bytes for validation against the benchmark integrity manifest.
+*.json -text
+*.csv -text
+*.png binary
+*.pdf binary
+*.pptx binary

@@ -1,0 +1,37 @@
+{
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12650H",
+  "physical_cores": 10,
+  "logical_processors": 16,
+  "ram_bytes": 16778108928,
+  "free_kib": 4978524,
+  "os": "Microsoft Windows 10 Enterprise 10.0.19045",
+  "started": "2026-12-24T19:36:22.944340+03:30",
+  "order": [
+    1,
+    8,
+    2,
+    4
+  ],
+  "seed": 42,
+  "python": "3.12.10",
+  "warmups": 1,
+  "repetitions": 3,
+  "partitions": 17,
+  "dataset_sha256": "bca9507e1dd300e25f1da163fd271ed7f6f85395597a73e06d98928ac4a56885",
+  "bytes": 189440417,
+  "emails": 192112,
+  "features": 32768,
+  "driver_memory": "3g",
+  "aqe": false,
+  "java": "17.0.15+6",
+  "spark": "3.5.5",
+  "pyspark": "3.5.5",
+  "tokens": 49234400,
+  "masters": [
+    "local[1]",
+    "local[8]",
+    "local[2]",
+    "local[4]"
+  ],
+  "finished": "2026-12-24T19:41:47.370544+03:30"
+}
